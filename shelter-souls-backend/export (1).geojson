@@ -1,0 +1,4515 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-10-25T08:38:45Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/539996696",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Chata Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4007074,
+          32.3174482
+        ]
+      },
+      "id": "node/539996696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/540018346",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4108607,
+          32.3288118
+        ]
+      },
+      "id": "node/540018346"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/540018355",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Mandhara Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4247377,
+          32.3322025
+        ]
+      },
+      "id": "node/540018355"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/540133340",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Bakluddu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6665471,
+          32.1246315
+        ]
+      },
+      "id": "node/540133340"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673858648",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "ele": "1655",
+        "name": "Naguni"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.392756,
+          32.2255008
+        ]
+      },
+      "id": "node/673858648"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673861341",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "description": "Lean in to Boulder, shelter can be made only using tarpaulin.",
+        "fireplace": "yes",
+        "name": "Manhudd",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.391683,
+          32.2391662
+        ]
+      },
+      "id": "node/673861341"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673872659",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Trakdi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3682497,
+          32.2624904
+        ]
+      },
+      "id": "node/673872659"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673872951",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Lower Manhudd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3680382,
+          32.2728084
+        ]
+      },
+      "id": "node/673872951"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673872991",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Upper Manhudd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3669171,
+          32.2766969
+        ]
+      },
+      "id": "node/673872991"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673873811",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Karthani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3513713,
+          32.2477268
+        ]
+      },
+      "id": "node/673873811"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673874089",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Leta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3449389,
+          32.2463456
+        ]
+      },
+      "id": "node/673874089"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/716099117",
+        "amenity": "shelter",
+        "fireplace": "yes",
+        "name": "Duggi Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2959462,
+          32.374464
+        ]
+      },
+      "id": "node/716099117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/716321679",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4266739,
+          32.4699924
+        ]
+      },
+      "id": "node/716321679"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/716322157",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4312811,
+          32.4725648
+        ]
+      },
+      "id": "node/716322157"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/773389399",
+        "amenity": "shelter",
+        "name": "Duggi Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.294235,
+          32.3663854
+        ]
+      },
+      "id": "node/773389399"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/773402130",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5563417,
+          32.338392
+        ]
+      },
+      "id": "node/773402130"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/773402190",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5614952,
+          32.3388
+        ]
+      },
+      "id": "node/773402190"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/773403195",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5726131,
+          32.3600526
+        ]
+      },
+      "id": "node/773403195"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/773622125",
+        "amenity": "shelter",
+        "name": "Sukh Dali"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6256722,
+          32.3789446
+        ]
+      },
+      "id": "node/773622125"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/781584695",
+        "amenity": "shelter",
+        "fireplace": "no",
+        "name": "Malhi Farm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9606094,
+          30.8035727
+        ]
+      },
+      "id": "node/781584695"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/781629766",
+        "amenity": "shelter",
+        "name": "Fire Place"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9629268,
+          30.8054158
+        ]
+      },
+      "id": "node/781629766"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/848343714",
+        "amenity": "shelter",
+        "bench": "yes",
+        "bin": "yes",
+        "ele": "3855",
+        "name": "Devi ki Marhi shepherd hut",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9716279,
+          32.2220838
+        ]
+      },
+      "id": "node/848343714"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/848344011",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "ele": "4013",
+        "name": "Devi ki Marhi II Shepherd Hut",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9927591,
+          32.2239523
+        ]
+      },
+      "id": "node/848344011"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/848344087",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "ele": "3533",
+        "name": "Lumba Padh",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9214599,
+          32.2594448
+        ]
+      },
+      "id": "node/848344087"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/848344153",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "ele": "3694",
+        "name": "Garhthala shepherd hut",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9439088,
+          32.2370367
+        ]
+      },
+      "id": "node/848344153"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/948033971",
+        "amenity": "shelter",
+        "name": "Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4229601,
+          32.3042945
+        ]
+      },
+      "id": "node/948033971"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1429043569",
+        "amenity": "shelter",
+        "board_type": "notice",
+        "information": "board",
+        "operator": "Divisional Railway Manager (N.R)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.6174834,
+          30.941958
+        ]
+      },
+      "id": "node/1429043569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2377359276",
+        "amenity": "social_facility",
+        "name": "Retirement House",
+        "social_facility": "group_home",
+        "social_facility:for": "senior"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3241942,
+          32.2280482
+        ]
+      },
+      "id": "node/2377359276"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3067019065",
+        "amenity": "shelter",
+        "bench": "yes",
+        "building": "roof",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Charan",
+        "name:hi": "चरान",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3280226,
+          32.2055729
+        ]
+      },
+      "id": "node/3067019065"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3251863342",
+        "amenity": "shelter",
+        "name": "Gaur Brahman Dharamshala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8709284,
+          30.1688746
+        ]
+      },
+      "id": "node/3251863342"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3664140518",
+        "amenity": "shelter",
+        "name": "Gaddi Shelter Point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3802055,
+          32.2851541
+        ]
+      },
+      "id": "node/3664140518"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3664155705",
+        "amenity": "shelter",
+        "name": "Gaddi Shelter Point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3598658,
+          32.2837986
+        ]
+      },
+      "id": "node/3664155705"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3664160447",
+        "amenity": "shelter",
+        "bin": "no",
+        "name": "Seasonal Gaddi Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.364054,
+          32.2825162
+        ]
+      },
+      "id": "node/3664160447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4223773190",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.2531299,
+          31.4184225
+        ]
+      },
+      "id": "node/4223773190"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4344424332",
+        "amenity": "social_facility",
+        "name": "Mess Hostel No. 5",
+        "social_facility": "food_bank"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4551933,
+          30.3606405
+        ]
+      },
+      "id": "node/4344424332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4344425898",
+        "amenity": "social_facility",
+        "name": "Mess Hostel No. 6",
+        "social_facility": "food_bank"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4545141,
+          30.3614136
+        ]
+      },
+      "id": "node/4344425898"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4344430281",
+        "amenity": "social_facility",
+        "name": "Mess hostel No. 7",
+        "social_facility": "food_bank"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4538462,
+          30.3621773
+        ]
+      },
+      "id": "node/4344430281"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4347036843",
+        "amenity": "social_facility",
+        "social_facility": "food_bank"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6651909,
+          30.6846882
+        ]
+      },
+      "id": "node/4347036843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4353381689",
+        "amenity": "animal_shelter",
+        "name": "NDRI cattle yard"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9814829,
+          29.7039804
+        ]
+      },
+      "id": "node/4353381689"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4361323594",
+        "amenity": "shelter",
+        "name:en": "Workshop Shed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8097625,
+          30.9009565
+        ]
+      },
+      "id": "node/4361323594"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4605549656",
+        "amenity": "shelter",
+        "bin": "no",
+        "shelter_type": "sun_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7344663,
+          32.0490901
+        ]
+      },
+      "id": "node/4605549656"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4865862321",
+        "amenity": "shelter",
+        "internet_access": "wlan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3642135,
+          32.1899647
+        ]
+      },
+      "id": "node/4865862321"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4907668267",
+        "addr:city": "Chamba",
+        "addr:street": "Duggi Goth Lam Dal Trail",
+        "amenity": "shelter",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3015195,
+          32.3480683
+        ]
+      },
+      "id": "node/4907668267"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5194392426",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.3021712,
+          31.5367134
+        ]
+      },
+      "id": "node/5194392426"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5363046718",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8342419,
+          31.6337156
+        ]
+      },
+      "id": "node/5363046718"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5363046719",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8324244,
+          31.6348811
+        ]
+      },
+      "id": "node/5363046719"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5363046720",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8346238,
+          31.6349701
+        ]
+      },
+      "id": "node/5363046720"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5507502830",
+        "amenity": "shelter",
+        "bin": "no",
+        "name": "Boulder Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2658972,
+          32.2963191
+        ]
+      },
+      "id": "node/5507502830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5565686378",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8328705,
+          31.6351963
+        ]
+      },
+      "id": "node/5565686378"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5571006642",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8339662,
+          31.6355486
+        ]
+      },
+      "id": "node/5571006642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5963597351",
+        "addr:street": "Sunni Thach Lumba Padh Trail",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8942256,
+          32.2630768
+        ]
+      },
+      "id": "node/5963597351"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6228833846",
+        "amenity": "shelter",
+        "highway": "bus_stop",
+        "name": "Sukhbagh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7223224,
+          32.0203981
+        ]
+      },
+      "id": "node/6228833846"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6464367522",
+        "amenity": "shelter",
+        "bench": "yes",
+        "bin": "no",
+        "name": "Bakloh Cantonment Rain Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9240883,
+          32.4702868
+        ]
+      },
+      "id": "node/6464367522"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6464429552",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.925814,
+          32.465539
+        ]
+      },
+      "id": "node/6464429552"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6464429553",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9245912,
+          32.4658285
+        ]
+      },
+      "id": "node/6464429553"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6499802376",
+        "amenity": "shelter",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1058221,
+          31.759291
+        ]
+      },
+      "id": "node/6499802376"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6500559456",
+        "amenity": "shelter",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2303128,
+          32.0056532
+        ]
+      },
+      "id": "node/6500559456"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6500990890",
+        "amenity": "shelter",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2687328,
+          32.0967721
+        ]
+      },
+      "id": "node/6500990890"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6500990895",
+        "amenity": "shelter",
+        "name": "Samela-2",
+        "name:hi": "समेला-२",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.259727,
+          32.0845576
+        ]
+      },
+      "id": "node/6500990895"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6500990898",
+        "amenity": "shelter",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2571345,
+          32.0798063
+        ]
+      },
+      "id": "node/6500990898"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6503199903",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3098369,
+          32.247863
+        ]
+      },
+      "id": "node/6503199903"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6503199935",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3091884,
+          32.2477507
+        ]
+      },
+      "id": "node/6503199935"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6506109422",
+        "amenity": "shelter",
+        "bench": "yes",
+        "public_transport": "platform",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3182238,
+          32.2311396
+        ]
+      },
+      "id": "node/6506109422"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6506173907",
+        "amenity": "shelter",
+        "bench": "yes",
+        "public_transport": "platform",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2950823,
+          32.1602685
+        ]
+      },
+      "id": "node/6506173907"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6506250694",
+        "amenity": "shelter",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.060306,
+          32.225316
+        ]
+      },
+      "id": "node/6506250694"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6506366627",
+        "amenity": "shelter",
+        "name": "Nyajpur",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8805145,
+          32.2977544
+        ]
+      },
+      "id": "node/6506366627"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6580777034",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6440297,
+          32.2090545
+        ]
+      },
+      "id": "node/6580777034"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6580809343",
+        "amenity": "shelter",
+        "name": "Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3692582,
+          32.2727463
+        ]
+      },
+      "id": "node/6580809343"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6580822500",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6340091,
+          32.2092106
+        ]
+      },
+      "id": "node/6580822500"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589024761",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6068539,
+          32.1449782
+        ]
+      },
+      "id": "node/6589024761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589024762",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6064971,
+          32.1449688
+        ]
+      },
+      "id": "node/6589024762"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589027131",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6086029,
+          32.1493358
+        ]
+      },
+      "id": "node/6589027131"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589325647",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6208806,
+          32.1407823
+        ]
+      },
+      "id": "node/6589325647"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589379826",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.674888,
+          32.2073934
+        ]
+      },
+      "id": "node/6589379826"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589379827",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6815022,
+          32.2095666
+        ]
+      },
+      "id": "node/6589379827"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589379936",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6783143,
+          32.1976526
+        ]
+      },
+      "id": "node/6589379936"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589379938",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6657844,
+          32.1956646
+        ]
+      },
+      "id": "node/6589379938"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6611683656",
+        "amenity": "social_facility",
+        "description": "They seem to sell handicrafts and clothes etc.",
+        "name": "Guru Dhara Self Help Group",
+        "opening_hours": "Mo-Su 09:00-19:00 \"summer\"; Mo-Su 09:00-17:00 \"winter\"",
+        "social_facility": "social_club"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3593982,
+          32.1747192
+        ]
+      },
+      "id": "node/6611683656"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6632901642",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9505104,
+          32.2310121
+        ]
+      },
+      "id": "node/6632901642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6632901643",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8858924,
+          32.2711841
+        ]
+      },
+      "id": "node/6632901643"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6632901644",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8900111,
+          32.2762967
+        ]
+      },
+      "id": "node/6632901644"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6705265908",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Madhi",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8120031,
+          32.3813977
+        ]
+      },
+      "id": "node/6705265908"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6705266048",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Shepherd Tarp Shelter",
+        "shelter_type": "rock_shelter",
+        "tourism": "camp_site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8128038,
+          32.3873512
+        ]
+      },
+      "id": "node/6705266048"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6705266092",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8192582,
+          32.3958285
+        ]
+      },
+      "id": "node/6705266092"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6705266093",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.821769,
+          32.3963889
+        ]
+      },
+      "id": "node/6705266093"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6705266233",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter",
+        "tourism": "camp_site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8261376,
+          32.4039075
+        ]
+      },
+      "id": "node/6705266233"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6718716501",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4248312,
+          32.2372494
+        ]
+      },
+      "id": "node/6718716501"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6721260168",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4238883,
+          32.1985828
+        ]
+      },
+      "id": "node/6721260168"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6721260544",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4308676,
+          32.2052754
+        ]
+      },
+      "id": "node/6721260544"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6771167755",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8570077,
+          32.134786
+        ]
+      },
+      "id": "node/6771167755"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6771167783",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8495735,
+          32.1330857
+        ]
+      },
+      "id": "node/6771167783"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6779627627",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7275728,
+          32.049965
+        ]
+      },
+      "id": "node/6779627627"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6781147515",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Madhi",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9235796,
+          32.1035781
+        ]
+      },
+      "id": "node/6781147515"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6782380090",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6825631,
+          32.2206017
+        ]
+      },
+      "id": "node/6782380090"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6790330983",
+        "amenity": "shelter",
+        "name": "House"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8572663,
+          32.1343861
+        ]
+      },
+      "id": "node/6790330983"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6790345923",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.882095,
+          32.1803765
+        ]
+      },
+      "id": "node/6790345923"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6795176310",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4089483,
+          32.2106981
+        ]
+      },
+      "id": "node/6795176310"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6821955393",
+        "amenity": "shelter",
+        "name": "Tarp Shelter",
+        "shelter_type": "lean_to"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7546382,
+          32.439829
+        ]
+      },
+      "id": "node/6821955393"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6821958986",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7570833,
+          32.4380698
+        ]
+      },
+      "id": "node/6821958986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6821959131",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7438601,
+          32.4457098
+        ]
+      },
+      "id": "node/6821959131"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6821959276",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7317888,
+          32.4518104
+        ]
+      },
+      "id": "node/6821959276"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6822527714",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7287645,
+          32.3311478
+        ]
+      },
+      "id": "node/6822527714"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6822592288",
+        "amenity": "shelter",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6814204,
+          32.3338152
+        ]
+      },
+      "id": "node/6822592288"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6860159523",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6876411,
+          32.4918179
+        ]
+      },
+      "id": "node/6860159523"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6860347837",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7092945,
+          32.4752403
+        ]
+      },
+      "id": "node/6860347837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6860348221",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherdds Tarpuline Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6605354,
+          32.4989275
+        ]
+      },
+      "id": "node/6860348221"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6863400554",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.740987,
+          32.4802618
+        ]
+      },
+      "id": "node/6863400554"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6863405346",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Shelter",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7474309,
+          32.4806682
+        ]
+      },
+      "id": "node/6863405346"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6863405930",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7948604,
+          32.490069
+        ]
+      },
+      "id": "node/6863405930"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6863406089",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7737088,
+          32.4985242
+        ]
+      },
+      "id": "node/6863406089"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7142442584",
+        "amenity": "shelter",
+        "bench": "yes",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.3047905,
+          31.5383802
+        ]
+      },
+      "id": "node/7142442584"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7227395519",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5041017,
+          32.1790217
+        ]
+      },
+      "id": "node/7227395519"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7227430370",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "shelter_type": "rock_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5083904,
+          32.1778706
+        ]
+      },
+      "id": "node/7227430370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7489415285",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Tarp Shelter",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6410074,
+          32.2234876
+        ]
+      },
+      "id": "node/7489415285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7489415429",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherd Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6340528,
+          32.2174832
+        ]
+      },
+      "id": "node/7489415429"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7492655847",
+        "amenity": "shelter",
+        "name": "Boulder Shelter",
+        "shelter_type": "lean_to"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6370118,
+          32.2258591
+        ]
+      },
+      "id": "node/7492655847"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7493824504",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6612156,
+          32.2231577
+        ]
+      },
+      "id": "node/7493824504"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7493824837",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Mud Roof Shelter",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6746756,
+          32.2172126
+        ]
+      },
+      "id": "node/7493824837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7493824838",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Mud Roof Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6804126,
+          32.1922428
+        ]
+      },
+      "id": "node/7493824838"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7493824839",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Mud Roof Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6788509,
+          32.1927401
+        ]
+      },
+      "id": "node/7493824839"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7493824840",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6837136,
+          32.1930219
+        ]
+      },
+      "id": "node/7493824840"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7498106660",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.614141,
+          32.2154973
+        ]
+      },
+      "id": "node/7498106660"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7498106839",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6013968,
+          32.2172426
+        ]
+      },
+      "id": "node/7498106839"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500311309",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Abandoned Shepherds Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.643811,
+          32.2291629
+        ]
+      },
+      "id": "node/7500311309"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500751420",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4818525,
+          32.2152405
+        ]
+      },
+      "id": "node/7500751420"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500752197",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.500029,
+          32.1711898
+        ]
+      },
+      "id": "node/7500752197"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500752198",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4932998,
+          32.1746794
+        ]
+      },
+      "id": "node/7500752198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500752199",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4837851,
+          32.1753826
+        ]
+      },
+      "id": "node/7500752199"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500752200",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4826179,
+          32.1750595
+        ]
+      },
+      "id": "node/7500752200"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500752201",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.479115,
+          32.1750934
+        ]
+      },
+      "id": "node/7500752201"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500752202",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4799905,
+          32.1703007
+        ]
+      },
+      "id": "node/7500752202"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7500752203",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4844465,
+          32.170912
+        ]
+      },
+      "id": "node/7500752203"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7588326778",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepherds Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6675213,
+          32.1830202
+        ]
+      },
+      "id": "node/7588326778"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7651506949",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Tarp Shepherd Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6485393,
+          32.264075
+        ]
+      },
+      "id": "node/7651506949"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7713720701",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Boulder Tarp Shetler (Seasonal)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5774448,
+          32.1651499
+        ]
+      },
+      "id": "node/7713720701"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7713720702",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Overhang Boulder Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5711449,
+          32.1540569
+        ]
+      },
+      "id": "node/7713720702"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7713720703",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Boulder Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5742549,
+          32.1555225
+        ]
+      },
+      "id": "node/7713720703"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7866496289",
+        "addr:district": "Faridkot",
+        "addr:full": "Jaito",
+        "addr:postcode": "151202",
+        "addr:state": "Punjab",
+        "amenity": "social_facility",
+        "name": "Goyal Nursing Home",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior",
+        "source": "Local Knowledge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.886306,
+          30.445875
+        ]
+      },
+      "id": "node/7866496289"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7866496303",
+        "addr:district": "Faridkot",
+        "addr:full": "Jaito",
+        "addr:postcode": "151202",
+        "addr:state": "Punjab",
+        "amenity": "social_facility",
+        "name": "Garg Nursing Home",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior",
+        "source": "Local Knowledge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.885626,
+          30.450274
+        ]
+      },
+      "id": "node/7866496303"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8314125753",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7444144,
+          32.0584796
+        ]
+      },
+      "id": "node/8314125753"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8356723474",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.679652,
+          32.1921967
+        ]
+      },
+      "id": "node/8356723474"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8459915249",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7310331,
+          30.6637251
+        ]
+      },
+      "id": "node/8459915249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8574344117",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2753989,
+          32.2929805
+        ]
+      },
+      "id": "node/8574344117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8689596483",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2873497,
+          32.3140749
+        ]
+      },
+      "id": "node/8689596483"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8761044046",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.098824,
+          32.3868718
+        ]
+      },
+      "id": "node/8761044046"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8764503025",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Jaadi Goth"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3422739,
+          32.293944
+        ]
+      },
+      "id": "node/8764503025"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8764510447",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3209573,
+          32.3016229
+        ]
+      },
+      "id": "node/8764510447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8780375217",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2922755,
+          32.2890694
+        ]
+      },
+      "id": "node/8780375217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8831180026",
+        "amenity": "shelter",
+        "name": "Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3683823,
+          32.2741904
+        ]
+      },
+      "id": "node/8831180026"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8888033400",
+        "amenity": "animal_shelter",
+        "name": "Cattle Yard"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.981588,
+          29.7041309
+        ]
+      },
+      "id": "node/8888033400"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9105260866",
+        "addr:city": "Husnar",
+        "addr:postcode": "152101",
+        "addr:street": "Husnar-Madhir Road",
+        "amenity": "animal_shelter",
+        "animal_shelter": "cow",
+        "name": "Gaushala",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.6389006,
+          30.2295064
+        ]
+      },
+      "id": "node/9105260866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9110524344",
+        "amenity": "shelter",
+        "name": "Diwan Hall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3557872,
+          29.8983385
+        ]
+      },
+      "id": "node/9110524344"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9192694538",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9730351,
+          32.0200236
+        ]
+      },
+      "id": "node/9192694538"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9192707931",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9685423,
+          32.0229998
+        ]
+      },
+      "id": "node/9192707931"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9192716497",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9734148,
+          32.0163629
+        ]
+      },
+      "id": "node/9192716497"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9192727606",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9917713,
+          32.0397674
+        ]
+      },
+      "id": "node/9192727606"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9192749977",
+        "amenity": "shelter",
+        "name": "Open shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9594839,
+          32.023746
+        ]
+      },
+      "id": "node/9192749977"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9192754117",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9972283,
+          32.1051546
+        ]
+      },
+      "id": "node/9192754117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9192754118",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9804459,
+          32.0109084
+        ]
+      },
+      "id": "node/9192754118"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9207762925",
+        "amenity": "shelter",
+        "name": "Cave shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9860683,
+          31.9694352
+        ]
+      },
+      "id": "node/9207762925"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9207773858",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9790147,
+          32.0045531
+        ]
+      },
+      "id": "node/9207773858"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9263895611",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7144206,
+          32.0598083
+        ]
+      },
+      "id": "node/9263895611"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10129519573",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3415456,
+          31.4091543
+        ]
+      },
+      "id": "node/10129519573"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10285663109",
+        "amenity": "shelter",
+        "internet_access": "wlan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.3854433,
+          31.5308149
+        ]
+      },
+      "id": "node/10285663109"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10542193319",
+        "amenity": "shelter",
+        "description": "Emergency shelter built by shepherds"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.275392,
+          32.2929802
+        ]
+      },
+      "id": "node/10542193319"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10574322321",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3237441,
+          32.2534715
+        ]
+      },
+      "id": "node/10574322321"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10680601504",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.973986,
+          31.92208
+        ]
+      },
+      "id": "node/10680601504"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10680626706",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9123542,
+          32.0114785
+        ]
+      },
+      "id": "node/10680626706"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10680626707",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9215381,
+          32.0201252
+        ]
+      },
+      "id": "node/10680626707"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10680626709",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9109219,
+          32.0423772
+        ]
+      },
+      "id": "node/10680626709"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10680626710",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9167852,
+          32.0283345
+        ]
+      },
+      "id": "node/10680626710"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10680998278",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9942313,
+          31.8672438
+        ]
+      },
+      "id": "node/10680998278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10720509460",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7408008,
+          30.7042651
+        ]
+      },
+      "id": "node/10720509460"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10796806759",
+        "amenity": "shelter",
+        "description": "Shelter with 3 benches"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.714429,
+          32.0362615
+        ]
+      },
+      "id": "node/10796806759"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10915437709",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3030205,
+          32.2605824
+        ]
+      },
+      "id": "node/10915437709"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11035951038",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9901302,
+          32.0409034
+        ]
+      },
+      "id": "node/11035951038"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11119300119",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8314675,
+          31.6332606
+        ]
+      },
+      "id": "node/11119300119"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11123403391",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8182324,
+          31.6400235
+        ]
+      },
+      "id": "node/11123403391"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11123449005",
+        "amenity": "shelter",
+        "shelter_type": "picnic_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8181421,
+          31.6409579
+        ]
+      },
+      "id": "node/11123449005"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11147454012",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7797183,
+          30.7289468
+        ]
+      },
+      "id": "node/11147454012"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11285212277",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7444089,
+          32.0587399
+        ]
+      },
+      "id": "node/11285212277"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11343151675",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1013579,
+          31.7558875
+        ]
+      },
+      "id": "node/11343151675"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11343151677",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1188113,
+          31.7828511
+        ]
+      },
+      "id": "node/11343151677"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11343151713",
+        "amenity": "shelter",
+        "bench": "no",
+        "bus": "yes",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "shelter_type": "public_transport"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.205775,
+          31.8478286
+        ]
+      },
+      "id": "node/11343151713"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11343151775",
+        "amenity": "social_facility",
+        "name": "Langarsthal",
+        "social_facility": "food_bank"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0931648,
+          31.7248203
+        ]
+      },
+      "id": "node/11343151775"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11400843864",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7589104,
+          30.6929717
+        ]
+      },
+      "id": "node/11400843864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11400843865",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7584866,
+          30.692703
+        ]
+      },
+      "id": "node/11400843865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11401136072",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7399713,
+          30.7040628
+        ]
+      },
+      "id": "node/11401136072"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11416810269",
+        "amenity": "shelter",
+        "name": "Bapu Ki Dharmshala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1669603,
+          29.1045325
+        ]
+      },
+      "id": "node/11416810269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11763221125",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1966864,
+          31.9428619
+        ]
+      },
+      "id": "node/11763221125"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11821804245",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.434168,
+          31.4508163
+        ]
+      },
+      "id": "node/11821804245"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11821840411",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.4371781,
+          31.4498697
+        ]
+      },
+      "id": "node/11821840411"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11822028506",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.4318808,
+          31.4514617
+        ]
+      },
+      "id": "node/11822028506"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11822028507",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.4319024,
+          31.4514584
+        ]
+      },
+      "id": "node/11822028507"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11822147842",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.4288255,
+          31.4397632
+        ]
+      },
+      "id": "node/11822147842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11822147843",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.4293929,
+          31.4395869
+        ]
+      },
+      "id": "node/11822147843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11822147874",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.4296838,
+          31.440176
+        ]
+      },
+      "id": "node/11822147874"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11822147905",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.428991,
+          31.440376
+        ]
+      },
+      "id": "node/11822147905"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11822449165",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.416551,
+          31.5296868
+        ]
+      },
+      "id": "node/11822449165"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12039858500",
+        "amenity": "shelter",
+        "name": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7886652,
+          32.0593675
+        ]
+      },
+      "id": "node/12039858500"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12039860757",
+        "amenity": "shelter",
+        "name": "MatinuDhar Sarai"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7619641,
+          32.0363261
+        ]
+      },
+      "id": "node/12039860757"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12260730234",
+        "amenity": "shelter",
+        "name": "Goth"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.049414,
+          32.4975
+        ]
+      },
+      "id": "node/12260730234"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12284609952",
+        "amenity": "shelter",
+        "name": "House"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9760334,
+          31.9907508
+        ]
+      },
+      "id": "node/12284609952"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12351815319",
+        "amenity": "shelter",
+        "name": "Temporary Shepherd Shelter/Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7406612,
+          32.0861446
+        ]
+      },
+      "id": "node/12351815319"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12453133973",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "operator": "Department of Forests & Wildlife, Union Territory Chandigarh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8624901,
+          30.7721406
+        ]
+      },
+      "id": "node/12453133973"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976268",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96734,
+          32.06092
+        ]
+      },
+      "id": "node/12487976268"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976269",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96311,
+          32.0597
+        ]
+      },
+      "id": "node/12487976269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976270",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95919,
+          32.0669
+        ]
+      },
+      "id": "node/12487976270"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976271",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95737,
+          32.0678
+        ]
+      },
+      "id": "node/12487976271"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976272",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95396,
+          32.06814
+        ]
+      },
+      "id": "node/12487976272"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976273",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95101,
+          32.06807
+        ]
+      },
+      "id": "node/12487976273"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976274",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94556,
+          32.06963
+        ]
+      },
+      "id": "node/12487976274"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976275",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94223,
+          32.06341
+        ]
+      },
+      "id": "node/12487976275"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976276",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93762,
+          32.05671
+        ]
+      },
+      "id": "node/12487976276"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976277",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93864,
+          32.05614
+        ]
+      },
+      "id": "node/12487976277"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976278",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93954,
+          32.0537
+        ]
+      },
+      "id": "node/12487976278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976279",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93966,
+          32.05208
+        ]
+      },
+      "id": "node/12487976279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976283",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94094,
+          32.04199
+        ]
+      },
+      "id": "node/12487976283"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976284",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94233,
+          32.04148
+        ]
+      },
+      "id": "node/12487976284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976285",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94505,
+          32.0377
+        ]
+      },
+      "id": "node/12487976285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976286",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94597,
+          32.03755
+        ]
+      },
+      "id": "node/12487976286"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976290",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95838,
+          32.02605
+        ]
+      },
+      "id": "node/12487976290"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12487976291",
+        "amenity": "shelter",
+        "name": "Open rock shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96112,
+          32.02526
+        ]
+      },
+      "id": "node/12487976291"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12556703107",
+        "addr:city": "Bhirdana",
+        "addr:district": "Fatehabad",
+        "amenity": "animal_shelter",
+        "animal_shelter": "cow",
+        "name": "RADHA KRISHAN GAUSALA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5572798,
+          29.5464564
+        ]
+      },
+      "id": "node/12556703107"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12595631261",
+        "amenity": "social_facility",
+        "name": "Earlier MC house",
+        "social_facility": "group_home",
+        "social_facility:for": "senior"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5804374,
+          29.6812253
+        ]
+      },
+      "id": "node/12595631261"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12595634462",
+        "amenity": "social_facility",
+        "name": "Fauji sir ka ghar",
+        "social_facility": "group_home",
+        "social_facility:for": "senior"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5808002,
+          29.6810826
+        ]
+      },
+      "id": "node/12595634462"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12595652569",
+        "amenity": "shelter",
+        "shelter_type": "shelter_3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5728408,
+          29.6790671
+        ]
+      },
+      "id": "node/12595652569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12595658351",
+        "amenity": "shelter",
+        "name": "Shelter 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5742544,
+          29.6810586
+        ]
+      },
+      "id": "node/12595658351"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12595673304",
+        "amenity": "shelter",
+        "name": "broken shelter 4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5736128,
+          29.6790216
+        ]
+      },
+      "id": "node/12595673304"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12595676643",
+        "amenity": "shelter",
+        "name": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5735461,
+          29.681134
+        ]
+      },
+      "id": "node/12595676643"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12596162131",
+        "amenity": "shelter",
+        "name": "DERA BABA MAHARAJ AASRAM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7014971,
+          29.1500422
+        ]
+      },
+      "id": "node/12596162131"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12738219031",
+        "amenity": "animal_shelter",
+        "animal": "buffalo",
+        "attraction": "animal",
+        "name": "Bansudhar Gaushala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9799529,
+          29.5925219
+        ]
+      },
+      "id": "node/12738219031"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12853415546",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Overhang Rock Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7472541,
+          32.3052992
+        ]
+      },
+      "id": "node/12853415546"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12870313764",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Gaddi Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3374215,
+          32.2619093
+        ]
+      },
+      "id": "node/12870313764"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12870313765",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Trimund Sarai"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3527225,
+          32.270225
+        ]
+      },
+      "id": "node/12870313765"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12880175514",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonla Gaddi Shepheard Tarp Sehlter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9514317,
+          32.3236622
+        ]
+      },
+      "id": "node/12880175514"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12880175563",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Shepheards Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7570782,
+          32.4011328
+        ]
+      },
+      "id": "node/12880175563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12880175578",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Shepheards Tarp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7130326,
+          32.4292668
+        ]
+      },
+      "id": "node/12880175578"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12880202510",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Tarp Seasonal Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.76669,
+          32.4388604
+        ]
+      },
+      "id": "node/12880202510"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12880202604",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonla Shepheard Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7966954,
+          32.4421579
+        ]
+      },
+      "id": "node/12880202604"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12886254740",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Shepherd Tarp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7380526,
+          32.4101671
+        ]
+      },
+      "id": "node/12886254740"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12886255159",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seaosonal Shepherd Tarp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.713545,
+          32.4045771
+        ]
+      },
+      "id": "node/12886255159"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12896027010",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3222597,
+          32.2707459
+        ]
+      },
+      "id": "node/12896027010"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12896199003",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3089946,
+          32.4016202
+        ]
+      },
+      "id": "node/12896199003"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12896904273",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Overhang Boulder"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3204889,
+          32.2775386
+        ]
+      },
+      "id": "node/12896904273"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12896904345",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3112575,
+          32.3106898
+        ]
+      },
+      "id": "node/12896904345"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12903483725",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Sheapherd Tarp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7628867,
+          32.4347741
+        ]
+      },
+      "id": "node/12903483725"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12903535677",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7230242,
+          32.4397138
+        ]
+      },
+      "id": "node/12903535677"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12903535962",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7533945,
+          32.4425712
+        ]
+      },
+      "id": "node/12903535962"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12903535963",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.755856,
+          32.4406835
+        ]
+      },
+      "id": "node/12903535963"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12903535964",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7644689,
+          32.439704
+        ]
+      },
+      "id": "node/12903535964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12903897161",
+        "amenity": "shelter",
+        "shelter_type": "public_transport"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3255969,
+          32.2450858
+        ]
+      },
+      "id": "node/12903897161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12909681614",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepheard Seasonal Tarp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5496773,
+          32.2390169
+        ]
+      },
+      "id": "node/12909681614"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12913826241",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepheards open roof stone shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9064169,
+          32.3408184
+        ]
+      },
+      "id": "node/12913826241"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12913880465",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Rock Tarp Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9306335,
+          32.3425286
+        ]
+      },
+      "id": "node/12913880465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12913888418",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Open Roof Stone Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9501573,
+          32.3386161
+        ]
+      },
+      "id": "node/12913888418"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12959348220",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepheards Tarp Shelter (Seasonal)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6495113,
+          32.3080604
+        ]
+      },
+      "id": "node/12959348220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12959348264",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepheards Tarp Shelter (Seasonal)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6423616,
+          32.3087967
+        ]
+      },
+      "id": "node/12959348264"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12959453407",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Shepheards Tarp Shelter (Seasonal)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8632343,
+          32.2939678
+        ]
+      },
+      "id": "node/12959453407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12959453409",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Stacked Rock Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8697871,
+          32.2870264
+        ]
+      },
+      "id": "node/12959453409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12959453422",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Stacked Rocks Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8933002,
+          32.283326
+        ]
+      },
+      "id": "node/12959453422"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12992964023",
+        "amenity": "shelter",
+        "description": "cave made by hydroproject",
+        "name": "Tunnel cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3727461,
+          32.2438277
+        ]
+      },
+      "id": "node/12992964023"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12992995101",
+        "amenity": "shelter",
+        "name": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3867045,
+          32.2432041
+        ]
+      },
+      "id": "node/12992995101"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12993020549",
+        "amenity": "shelter",
+        "name": "Shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2738039,
+          32.2995129
+        ]
+      },
+      "id": "node/12993020549"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13094157298",
+        "amenity": "shelter",
+        "shelter_type": "public_transport"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2279563,
+          31.7878151
+        ]
+      },
+      "id": "node/13094157298"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13115324968",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Tarp Shelter Shepherd/Herb Collector"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8018733,
+          32.3523347
+        ]
+      },
+      "id": "node/13115324968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13115407328",
+        "amenity": "shelter",
+        "bench": "no",
+        "bin": "no",
+        "name": "Seasonal Shepherd Tarp Tent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8021543,
+          32.3483892
+        ]
+      },
+      "id": "node/13115407328"
+    }
+  ]
+}

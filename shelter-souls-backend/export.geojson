@@ -1,0 +1,128 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-10-24T08:18:29Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/781584695",
+        "amenity": "shelter",
+        "fireplace": "no",
+        "name": "Malhi Farm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9606094,
+          30.8035727
+        ]
+      },
+      "id": "node/781584695"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/781629766",
+        "amenity": "shelter",
+        "name": "Fire Place"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9629268,
+          30.8054158
+        ]
+      },
+      "id": "node/781629766"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1429043569",
+        "amenity": "shelter",
+        "board_type": "notice",
+        "information": "board",
+        "operator": "Divisional Railway Manager (N.R)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.6174834,
+          30.941958
+        ]
+      },
+      "id": "node/1429043569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4361323594",
+        "amenity": "shelter",
+        "name:en": "Workshop Shed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8097625,
+          30.9009565
+        ]
+      },
+      "id": "node/4361323594"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8459915249",
+        "amenity": "shelter",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7310331,
+          30.6637251
+        ]
+      },
+      "id": "node/8459915249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9105260866",
+        "addr:city": "Husnar",
+        "addr:postcode": "152101",
+        "addr:street": "Husnar-Madhir Road",
+        "amenity": "animal_shelter",
+        "animal_shelter": "cow",
+        "name": "Gaushala",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.6389006,
+          30.2295064
+        ]
+      },
+      "id": "node/9105260866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9110524344",
+        "amenity": "shelter",
+        "name": "Diwan Hall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3557872,
+          29.8983385
+        ]
+      },
+      "id": "node/9110524344"
+    }
+  ]
+}

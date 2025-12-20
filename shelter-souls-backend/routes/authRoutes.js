@@ -1,31 +1,4 @@
 
-// import express from "express";
-// import User from "../models/User.js";
-// import jwt from "jsonwebtoken";
-
-// const router = express.Router();
-
-// router.post("/login", async (req, res) => {
-//   const { email, password } = req.body;
-//   const user = await User.findOne({ email });
-//   if (!user || user.password !== password) {
-//     return res.status(401).json({ message: "Invalid email or password" });
-//   }
-
-//   const token = jwt.sign(
-//     { id: user._id, isAdmin: user.isAdmin, name: user.name, email: user.email },
-//     process.env.JWT_SECRET,
-//     { expiresIn: "1d" }
-//   );
-
-//   res.json({
-//     message: "Login successful",
-//     token,
-//     user: { id: user._id, name: user.name, email: user.email, isAdmin: user.isAdmin },
-//   });
-// });
-
-// export default router;
 import express from "express";
 import User from "../models/User.js";
 import jwt from "jsonwebtoken";

@@ -1,68 +1,60 @@
 
+// import mongoose from "mongoose";
+
+// const shelterSchema = new mongoose.Schema(
+//   {
+//     name: String,
+//     type: String, // "Human" or "Animal"
+//     address: String,
+//     contactPhone: String,
+//     contactEmail: String,
+//     spacesAvailable: Number,
+//     capacity: Number,
+//     currentPopulation: Number,
+//     description: String,
+//     location: {
+//       type: { type: String, enum: ["Point"], default: "Point" },
+//       coordinates: { type: [Number], required: true }, // [lon, lat]
+//     },
+//     addedBy: String,
+//     isApproved: { type: Boolean, default: false }, // <--- NEW
+//   },
+//   { timestamps: true }
+// );
+
+// shelterSchema.index({ location: "2dsphere" });
+
+// export default mongoose.model("Shelter", shelterSchema, "real shelters");
 import mongoose from "mongoose";
 
-const shelterSchema = new mongoose.Schema({
-  name: {
-    type: String,
-    required: true
-  },
-  address: {
-    type: String,
-    required: true
-  },
-  // GeoJSON format for MongoDB geospatial queries
-  location: {
-    type: {
-      type: String,
-      enum: ['Point'],
-      default: 'Point'
+const shelterSchema = new mongoose.Schema(
+  {
+    name: String,
+    type: String, // "Human" or "Animal"
+    address: String,
+    contactPhone: String,
+    contactEmail: String,
+    spacesAvailable: Number,
+    capacity: Number,
+    currentPopulation: Number,
+    description: String,
+    location: {
+      type: { type: String, enum: ["Point"], default: "Point" },
+      coordinates: { type: [Number], required: true }, // [longitude, latitude]
     },
-    coordinates: {
-      type: [Number], // [longitude, latitude]
-      required: true
-    }
+    addedBy: String,
+    // status used by admin panel for approval
+    status: {
+      type: String,
+      enum: ["pending", "approved", "rejected"],
+      default: "pending",
+    },
   },
-  type: {
-    type: String,
-    enum: ['human', 'animal'],
-    required: true
-  },
-  district: {
-    type: String,
-    required: true
-  },
-  capacity: {
-    type: Number,
-    required: true
-  },
-  currentPopulation: {
-    type: Number,
-    default: 0
-  },
-  cost: {
-    type: Number,
-    default: 0
-  },
-  contact: String,
-  status: {
-    type: String,
-    enum: ['pending', 'verified', 'rejected'],
-    default: 'pending'
-  },
-  isOvercrowded: {
-    type: Boolean,
-    default: false
-  },
-  addedBy: String,
-  // Additional fields
-  facilities: [String], // e.g., ['food', 'medical', 'clothing']
-  openHours: String,
-  description: String
-}, { 
-  timestamps: true 
-});
+  { timestamps: true }
+);
 
-// Create 2dsphere index for geospatial queries
-shelterSchema.index({ location: '2dsphere' });
+// Create 2dsphere index on location
+shelterSchema.index({ location: "2dsphere" });
 
-export default mongoose.model("Shelter", shelterSchema);
+// Export model using same name your routes import
+export default mongoose.model("Shelter", shelterSchema, "real shelters");

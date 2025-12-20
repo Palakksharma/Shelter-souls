@@ -1,109 +1,161 @@
 
-
 // import React, { useEffect, useState } from "react";
 // import axios from "axios";
-// import AdminSidebar from "./components/AdminSidebar";
-
 
 // export default function AdminShelters() {
 //   const [shelters, setShelters] = useState([]);
+//   const [message, setMessage] = useState("");
+
 //   useEffect(() => {
-//     axios.get("http://localhost:5000/api/admin/shelters", { withCredentials: true })
-//       .then(res => setShelters(res.data.data))
-//       .catch(() => alert("Failed to fetch shelters"));
+//     const fetchShelters = async () => {
+//       try {
+//         const token = localStorage.getItem("adminToken");
+//         const res = await axios.get("http://localhost:5000/api/admin/shelters", {
+//           headers: {
+//             Authorization: `Bearer ${token}`,
+//           },
+//         });
+//         setShelters(res.data.data || res.data || []);
+//       } catch (err) {
+//         setMessage("Failed to load shelters.");
+//       }
+//     };
+//     fetchShelters();
 //   }, []);
+
 //   return (
-//     <div className="flex">
-//       <AdminSidebar />
-//       <main className="flex-1 p-12 bg-gradient-to-br from-gray-900 to-black min-h-screen">
-//         <h1 className="text-3xl font-bold mb-8 text-blue-200">All Shelters</h1>
-//         <table className="w-full text-white bg-gray-800 rounded-lg overflow-hidden">
-//           <thead>
-//             <tr className="bg-gray-700">
-//               <th className="p-3">Name</th>
-//               <th>Type</th>
-//               <th>Contact</th>
-//               <th>Status</th>
-//               <th>Actions</th>
-//             </tr>
-//           </thead>
-//           <tbody>
-//             {shelters.map(shelter =>
-//               <tr key={shelter._id} className="border-t border-gray-700">
-//                 <td className="p-3">{shelter.name}</td>
-//                 <td>{shelter.type}</td>
-//                 <td>{shelter.contact}</td>
-//                 <td>{shelter.status}</td>
-//                 <td>
-//                   <button className="text-red-400 hover:underline">Delete</button>
-//                   {/* You can add edit here */}
-//                 </td>
-//               </tr>
-//             )}
-//           </tbody>
-//         </table>
-//       </main>
-//     </div>
+//     <section className="min-h-screen bg-slate-950 text-white py-10 px-4">
+//       <div className="max-w-6xl mx-auto">
+//         <h1 className="text-3xl font-bold mb-2">Manage Shelters</h1>
+//         <p className="text-slate-300 mb-6">
+//           View and manage all shelters in the system.
+//         </p>
+
+//         {message && <p className="mb-4 text-red-400">{message}</p>}
+
+//         {shelters.length === 0 ? (
+//           <p className="text-slate-400">No shelters found.</p>
+//         ) : (
+//           <div className="overflow-x-auto bg-slate-900/70 rounded-xl border border-slate-700 p-4">
+//             <table className="min-w-full text-left text-sm">
+//               <thead className="bg-slate-800">
+//                 <tr>
+//                   <th className="px-4 py-3">Name</th>
+//                   <th className="px-4 py-3">Type</th>
+//                   <th className="px-4 py-3">District</th>
+//                   <th className="px-4 py-3">Capacity</th>
+//                   <th className="px-4 py-3">Current</th>
+//                   <th className="px-4 py-3">Status</th>
+//                 </tr>
+//               </thead>
+//               <tbody>
+//                 {shelters.map((s) => (
+//                   <tr key={s._id} className="border-t border-slate-700">
+//                     <td className="px-4 py-3">{s.name}</td>
+//                     <td className="px-4 py-3 capitalize">{s.type}</td>
+//                     <td className="px-4 py-3">{s.district || "N/A"}</td>
+//                     <td className="px-4 py-3">{s.capacity}</td>
+//                     <td className="px-4 py-3">{s.currentPopulation}</td>
+//                     <td className="px-4 py-3">
+//                       <span
+//                         className={`px-2 py-1 rounded-full text-xs ${
+//                           s.status === "approved"
+//                             ? "bg-emerald-500/20 text-emerald-300"
+//                             : s.status === "pending"
+//                             ? "bg-yellow-500/20 text-yellow-300"
+//                             : "bg-red-500/20 text-red-300"
+//                         }`}
+//                       >
+//                         {s.status || "pending"}
+//                       </span>
+//                     </td>
+//                   </tr>
+//                 ))}
+//               </tbody>
+//             </table>
+//           </div>
+//         )}
+//       </div>
+//     </section>
 //   );
 // }
 import React, { useEffect, useState } from "react";
 import axios from "axios";
-import AdminSidebar from "../components/AdminSidebar";
 
 export default function AdminShelters() {
   const [shelters, setShelters] = useState([]);
+  const [message, setMessage] = useState("");
 
   useEffect(() => {
-    // Get token from localStorage
-    const token = localStorage.getItem("token");
-    if (!token) {
-      alert("You must log in first!");
-      return;
-    }
-    axios.get("http://localhost:5000/api/admin/shelters", {
-      headers: {
-        Authorization: `Bearer ${token}`
+    const fetchShelters = async () => {
+      try {
+        const token = localStorage.getItem("adminToken");
+        const res = await axios.get("http://localhost:5000/api/admin/shelters", {
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        });
+        setShelters(res.data.data || res.data || []);
+      } catch (err) {
+        setMessage("Failed to load shelters.");
       }
-    })
-    .then(res => setShelters(res.data.data))
-    .catch(() => alert("Failed to fetch shelters"));
+    };
+    fetchShelters();
   }, []);
 
   return (
-    <div className="flex">
-      <AdminSidebar />
-      <main className="flex-1 p-12 bg-gradient-to-br from-gray-900 to-black min-h-screen">
-        <h1 className="text-3xl font-bold mb-8 text-blue-200">All Shelters</h1>
-        <table className="w-full text-white bg-gray-800 rounded-lg overflow-hidden">
-          <thead>
-            <tr className="bg-gray-700">
-              <th className="p-3">Name</th>
-              <th>Type</th>
-              <th>Contact</th>
-              <th>Status</th>
-              <th>Actions</th>
-            </tr>
-          </thead>
-          <tbody>
-            {shelters.map(shelter =>
-              <tr key={shelter._id} className="border-t border-gray-700">
-                <td className="p-3">{shelter.name}</td>
-                <td>{shelter.type}</td>
-                <td>{shelter.contact}</td>
-                <td>{shelter.status}</td>
-                <td>
-                  <button className="text-red-400 hover:underline">Delete</button>
-                </td>
-              </tr>
-            )}
-            {shelters.length === 0 && (
-              <tr>
-                <td colSpan={5} className="text-center py-4">No shelters found.</td>
-              </tr>
-            )}
-          </tbody>
-        </table>
-      </main>
-    </div>
+    <section className="min-h-screen bg-slate-950 text-white py-10 px-4">
+      <div className="max-w-6xl mx-auto">
+        <h1 className="text-3xl font-bold mb-2">Manage Shelters</h1>
+        <p className="text-slate-300 mb-6">
+          View all shelters with their capacity, type and status.
+        </p>
+
+        {message && <p className="mb-4 text-red-400">{message}</p>}
+
+        {shelters.length === 0 ? (
+          <p className="text-slate-400">No shelters found.</p>
+        ) : (
+          <div className="overflow-x-auto bg-slate-900/70 rounded-xl border border-slate-700 p-4">
+            <table className="min-w-full text-left text-sm">
+              <thead className="bg-slate-800">
+                <tr>
+                  <th className="px-4 py-3">Name</th>
+                  <th className="px-4 py-3">Type</th>
+                  <th className="px-4 py-3">District</th>
+                  <th className="px-4 py-3">Capacity</th>
+                  <th className="px-4 py-3">Current</th>
+                  <th className="px-4 py-3">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                {shelters.map((s) => (
+                  <tr key={s._id} className="border-t border-slate-700">
+                    <td className="px-4 py-3">{s.name}</td>
+                    <td className="px-4 py-3 capitalize">{s.type}</td>
+                    <td className="px-4 py-3">{s.district || "N/A"}</td>
+                    <td className="px-4 py-3">{s.capacity}</td>
+                    <td className="px-4 py-3">{s.currentPopulation}</td>
+                    <td className="px-4 py-3">
+                      <span
+                        className={`px-2 py-1 rounded-full text-xs ${
+                          s.status === "approved"
+                            ? "bg-emerald-500/20 text-emerald-300"
+                            : s.status === "pending"
+                            ? "bg-yellow-500/20 text-yellow-300"
+                            : "bg-red-500/20 text-red-300"
+                        }`}
+                      >
+                        {s.status || "pending"}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
+    </section>
   );
 }
